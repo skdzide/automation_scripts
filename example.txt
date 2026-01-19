@@ -1,0 +1,10 @@
+List of Groceries
+Apples
+Bread
+Lettuce
+Seaweed
+Gum
+Goat meat
+Turnips
+Cheese
+Butter

@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "age": 28,
+    "hobbies": [
+      "running",
+      "reading",
+      "swimming"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Jane Doe",
+    "age": 24,
+    "hobbies": [
+      "cooking",
+      "painting",
+      "dancing"
+    ]
+  }
+]
